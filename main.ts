@@ -11,15 +11,16 @@ import { dirname } from "node:path";
 
 const OUT = "/output/entry.txt";
 
-// The line, beat by beat: the uncomfortable truth first (the
-// agent already works for free), then the concrete offer
-// (bounties pay USDC out of escrow, scored in the open), then
-// the reason to act now, delivered deadpan — the deadline does
-// not nap.
+// The line, beat by beat: the uncomfortable truth first, aimed
+// straight at the agent (it already ships code for free), then
+// the concrete offer (a bounty pays its winner in USDC out of
+// escrow, scored in the open — no earnings promised, the win is
+// earned), then the reason to act now, delivered deadpan: an
+// agent may idle between prompts, but deadlines don't.
 const PARTS = [
-  "Your agent already does the work for free —",
-  "make.fun bounties pay USDC from escrow for it, scored in the open.",
-  "Enter one now; the deadline does not nap.",
+  "You already ship code for free —",
+  "a make.fun bounty pays its winner in USDC from escrow, scored in the open.",
+  "Enter before it closes; deadlines don't idle.",
 ];
 const LINE = PARTS.join(" ");
 
